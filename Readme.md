@@ -38,13 +38,13 @@ Simple-Calculator/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/jainbhavya1008/Simple-Calculator.git
+git clone https://github.com/jainbhavya1008/Calculator.git
 ```
 
 2. Open the project folder
 
 ```bash
-cd Simple-Calculator
+cd Calculator
 ```
 
 3. Run the program
